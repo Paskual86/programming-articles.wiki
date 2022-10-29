@@ -1,2 +1,7 @@
 Welcome to the programming-articles wiki!
-`const component = () => {}`
+```typescript
+const component = () => {}
+var let = 1
+func test() {
+}
+```
